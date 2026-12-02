@@ -1,0 +1,409 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mxfile host="app.diagrams.net" modified="2026-12-02T00:00:00.000Z" agent="Poker Kitten database model" version="24.7.17" type="device">
+  <diagram name="01 Физическая модель" id="01 Физическая модель">
+    <mxGraphModel dx="1900" dy="1230" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1900" pageHeight="1230" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="2" value="" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F8F9F8;strokeColor=none;fontFamily=Arial;fontSize=15;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="0" y="0" width="1900" height="1230"/>
+        </mxCell>
+        <mxCell id="3" value="Poker Kitten - физическая модель БД" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=34;fontColor=#26343A;fontStyle=1;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="75" y="35" width="1550" height="56"/>
+        </mxCell>
+        <mxCell id="4" value="PostgreSQL 16  |  Ямалтдинов Эрнест Эмильевич, M3335  |  лабораторная работа 3" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=18;fontColor=#63747A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="75" y="94" width="1600" height="38"/>
+        </mxCell>
+        <mxCell id="5" value="PK - первичный ключ     FK - внешний ключ     UQ - уникальность     UX - уникальный индекс     1 : N - связь по внешнему ключу" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#E3F3EF;strokeColor=none;fontFamily=Arial;fontSize=17;fontColor=#176A68;fontStyle=1;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="75" y="150" width="1750" height="57"/>
+        </mxCell>
+        <mxCell id="6" value="" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#C9D8D6;fontFamily=Arial;fontSize=15;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="75" y="255" width="335" height="248"/>
+        </mxCell>
+        <mxCell id="7" value="app_user" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#176A68;strokeColor=#176A68;fontFamily=Arial;fontSize=21;fontColor=#FFFFFF;fontStyle=1;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="75" y="255" width="335" height="50"/>
+        </mxCell>
+        <mxCell id="8" value="PK  id  BIGINT" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#26343A;fontStyle=1;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="86" y="312" width="313" height="26"/>
+        </mxCell>
+        <mxCell id="9" value="UX  username  VARCHAR(32)" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="86" y="342" width="313" height="26"/>
+        </mxCell>
+        <mxCell id="10" value="password_hash  VARCHAR(255)" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="86" y="372" width="313" height="26"/>
+        </mxCell>
+        <mxCell id="11" value="balance  INTEGER" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="86" y="402" width="313" height="26"/>
+        </mxCell>
+        <mxCell id="12" value="last_refill_date  DATE" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="86" y="432" width="313" height="26"/>
+        </mxCell>
+        <mxCell id="13" value="created_at  TIMESTAMPTZ" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="86" y="462" width="313" height="26"/>
+        </mxCell>
+        <mxCell id="14" value="" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#C9D8D6;fontFamily=Arial;fontSize=15;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="75" y="720" width="335" height="248"/>
+        </mxCell>
+        <mxCell id="15" value="game_table" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#176A68;strokeColor=#176A68;fontFamily=Arial;fontSize=21;fontColor=#FFFFFF;fontStyle=1;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="75" y="720" width="335" height="50"/>
+        </mxCell>
+        <mxCell id="16" value="PK  id  BIGINT" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#26343A;fontStyle=1;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="86" y="777" width="313" height="26"/>
+        </mxCell>
+        <mxCell id="17" value="UQ  name  VARCHAR(60)" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="86" y="807" width="313" height="26"/>
+        </mxCell>
+        <mxCell id="18" value="small_blind  INTEGER" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="86" y="837" width="313" height="26"/>
+        </mxCell>
+        <mxCell id="19" value="big_blind  INTEGER" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="86" y="867" width="313" height="26"/>
+        </mxCell>
+        <mxCell id="20" value="buy_in  INTEGER" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="86" y="897" width="313" height="26"/>
+        </mxCell>
+        <mxCell id="21" value="is_active  BOOLEAN" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="86" y="927" width="313" height="26"/>
+        </mxCell>
+        <mxCell id="22" value="" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#C9D8D6;fontFamily=Arial;fontSize=15;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="550" y="255" width="340" height="248"/>
+        </mxCell>
+        <mxCell id="23" value="table_seat" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#176A68;strokeColor=#176A68;fontFamily=Arial;fontSize=21;fontColor=#FFFFFF;fontStyle=1;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="550" y="255" width="340" height="50"/>
+        </mxCell>
+        <mxCell id="24" value="PK FK  table_id  BIGINT" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#26343A;fontStyle=1;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="561" y="312" width="318" height="26"/>
+        </mxCell>
+        <mxCell id="25" value="PK  seat_no  SMALLINT" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="561" y="342" width="318" height="26"/>
+        </mxCell>
+        <mxCell id="26" value="UQ FK  user_id  BIGINT" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="561" y="372" width="318" height="26"/>
+        </mxCell>
+        <mxCell id="27" value="stack  INTEGER" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="561" y="402" width="318" height="26"/>
+        </mxCell>
+        <mxCell id="28" value="joined_at  TIMESTAMPTZ" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="561" y="432" width="318" height="26"/>
+        </mxCell>
+        <mxCell id="29" value="leave_after_hand  BOOLEAN" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="561" y="462" width="318" height="26"/>
+        </mxCell>
+        <mxCell id="30" value="" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#C9D8D6;fontFamily=Arial;fontSize=15;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="550" y="720" width="340" height="398"/>
+        </mxCell>
+        <mxCell id="31" value="poker_hand" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#176A68;strokeColor=#176A68;fontFamily=Arial;fontSize=21;fontColor=#FFFFFF;fontStyle=1;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="550" y="720" width="340" height="50"/>
+        </mxCell>
+        <mxCell id="32" value="PK  id  BIGINT" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#26343A;fontStyle=1;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="561" y="777" width="318" height="26"/>
+        </mxCell>
+        <mxCell id="33" value="FK  table_id  BIGINT" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="561" y="807" width="318" height="26"/>
+        </mxCell>
+        <mxCell id="34" value="dealer_seat  SMALLINT" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="561" y="837" width="318" height="26"/>
+        </mxCell>
+        <mxCell id="35" value="phase  VARCHAR(12)" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="561" y="867" width="318" height="26"/>
+        </mxCell>
+        <mxCell id="36" value="turn_seat  SMALLINT" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="561" y="897" width="318" height="26"/>
+        </mxCell>
+        <mxCell id="37" value="turn_deadline_at  TIMESTAMPTZ" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="561" y="927" width="318" height="26"/>
+        </mxCell>
+        <mxCell id="38" value="pot  INTEGER" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="561" y="957" width="318" height="26"/>
+        </mxCell>
+        <mxCell id="39" value="current_bet  INTEGER" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="561" y="987" width="318" height="26"/>
+        </mxCell>
+        <mxCell id="40" value="min_raise  INTEGER" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="561" y="1017" width="318" height="26"/>
+        </mxCell>
+        <mxCell id="41" value="started_at  TIMESTAMPTZ" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="561" y="1047" width="318" height="26"/>
+        </mxCell>
+        <mxCell id="42" value="finished_at  TIMESTAMPTZ" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="561" y="1077" width="318" height="26"/>
+        </mxCell>
+        <mxCell id="43" value="" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#C9D8D6;fontFamily=Arial;fontSize=15;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1035" y="255" width="355" height="338"/>
+        </mxCell>
+        <mxCell id="44" value="hand_player" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#176A68;strokeColor=#176A68;fontFamily=Arial;fontSize=21;fontColor=#FFFFFF;fontStyle=1;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1035" y="255" width="355" height="50"/>
+        </mxCell>
+        <mxCell id="45" value="PK FK  hand_id  BIGINT" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#26343A;fontStyle=1;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1046" y="312" width="333" height="26"/>
+        </mxCell>
+        <mxCell id="46" value="PK FK  user_id  BIGINT" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1046" y="342" width="333" height="26"/>
+        </mxCell>
+        <mxCell id="47" value="UQ  seat_no  SMALLINT" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1046" y="372" width="333" height="26"/>
+        </mxCell>
+        <mxCell id="48" value="starting_stack  INTEGER" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1046" y="402" width="333" height="26"/>
+        </mxCell>
+        <mxCell id="49" value="contributed  INTEGER" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1046" y="432" width="333" height="26"/>
+        </mxCell>
+        <mxCell id="50" value="street_bet  INTEGER" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1046" y="462" width="333" height="26"/>
+        </mxCell>
+        <mxCell id="51" value="payout  INTEGER" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1046" y="492" width="333" height="26"/>
+        </mxCell>
+        <mxCell id="52" value="folded  BOOLEAN" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1046" y="522" width="333" height="26"/>
+        </mxCell>
+        <mxCell id="53" value="all_in  BOOLEAN" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1046" y="552" width="333" height="26"/>
+        </mxCell>
+        <mxCell id="54" value="" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#C9D8D6;fontFamily=Arial;fontSize=15;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1480" y="255" width="350" height="308"/>
+        </mxCell>
+        <mxCell id="55" value="hand_action" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#B65C72;strokeColor=#B65C72;fontFamily=Arial;fontSize=21;fontColor=#FFFFFF;fontStyle=1;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1480" y="255" width="350" height="50"/>
+        </mxCell>
+        <mxCell id="56" value="PK  id  BIGINT" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#26343A;fontStyle=1;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1491" y="312" width="328" height="26"/>
+        </mxCell>
+        <mxCell id="57" value="FK  hand_id  BIGINT" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1491" y="342" width="328" height="26"/>
+        </mxCell>
+        <mxCell id="58" value="FK  user_id  BIGINT" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1491" y="372" width="328" height="26"/>
+        </mxCell>
+        <mxCell id="59" value="street  VARCHAR(8)" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1491" y="402" width="328" height="26"/>
+        </mxCell>
+        <mxCell id="60" value="action_kind  VARCHAR(12)" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1491" y="432" width="328" height="26"/>
+        </mxCell>
+        <mxCell id="61" value="origin  VARCHAR(8)" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1491" y="462" width="328" height="26"/>
+        </mxCell>
+        <mxCell id="62" value="amount  INTEGER" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1491" y="492" width="328" height="26"/>
+        </mxCell>
+        <mxCell id="63" value="acted_at  TIMESTAMPTZ" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1491" y="522" width="328" height="26"/>
+        </mxCell>
+        <mxCell id="64" value="" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#C9D8D6;fontFamily=Arial;fontSize=15;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1480" y="750" width="350" height="248"/>
+        </mxCell>
+        <mxCell id="65" value="hand_card" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#B65C72;strokeColor=#B65C72;fontFamily=Arial;fontSize=21;fontColor=#FFFFFF;fontStyle=1;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1480" y="750" width="350" height="50"/>
+        </mxCell>
+        <mxCell id="66" value="PK FK  hand_id  BIGINT" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#26343A;fontStyle=1;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1491" y="807" width="328" height="26"/>
+        </mxCell>
+        <mxCell id="67" value="PK  draw_position  SMALLINT" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1491" y="837" width="328" height="26"/>
+        </mxCell>
+        <mxCell id="68" value="UQ  card_code  CHAR(2)" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1491" y="867" width="328" height="26"/>
+        </mxCell>
+        <mxCell id="69" value="FK  owner_user_id  BIGINT" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1491" y="897" width="328" height="26"/>
+        </mxCell>
+        <mxCell id="70" value="hole_position  SMALLINT" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1491" y="927" width="328" height="26"/>
+        </mxCell>
+        <mxCell id="71" value="board_position  SMALLINT" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1491" y="957" width="328" height="26"/>
+        </mxCell>
+        <mxCell id="72" value="1 : 0..1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;strokeColor=#176A68;strokeWidth=2;startArrow=ERone;startFill=0;endArrow=ERmany;endFill=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontColor=#176A68;fontSize=13;labelBackgroundColor=#F8F9F8;" edge="1" parent="1" source="6" target="22">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="73" value="1 : 0..6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;strokeColor=#176A68;strokeWidth=2;startArrow=ERone;startFill=0;endArrow=ERmany;endFill=0;exitX=1;exitY=0.2;exitDx=0;exitDy=0;entryX=0;entryY=0.8;entryDx=0;entryDy=0;fontColor=#176A68;fontSize=13;labelBackgroundColor=#F8F9F8;" edge="1" parent="1" source="14" target="22">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="470" y="690"/>
+              <mxPoint x="470" y="520"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="74" value="1 : N" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;strokeColor=#176A68;strokeWidth=2;startArrow=ERone;startFill=0;endArrow=ERmany;endFill=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontColor=#176A68;fontSize=13;labelBackgroundColor=#F8F9F8;" edge="1" parent="1" source="14" target="30">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="75" value="1 : 2..6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;strokeColor=#176A68;strokeWidth=2;startArrow=ERone;startFill=0;endArrow=ERmany;endFill=0;exitX=1;exitY=0.2;exitDx=0;exitDy=0;entryX=0;entryY=0.8;entryDx=0;entryDy=0;fontColor=#176A68;fontSize=13;labelBackgroundColor=#F8F9F8;" edge="1" parent="1" source="30" target="43">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="965" y="800"/>
+              <mxPoint x="965" y="555"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="76" value="1 : N" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;strokeColor=#176A68;strokeWidth=2;startArrow=ERone;startFill=0;endArrow=ERmany;endFill=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontColor=#176A68;fontSize=13;labelBackgroundColor=#F8F9F8;" edge="1" parent="1" source="6" target="43">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="245" y="230"/>
+              <mxPoint x="1210" y="230"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="77" value="1 : N" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;strokeColor=#176A68;strokeWidth=2;startArrow=ERone;startFill=0;endArrow=ERmany;endFill=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontColor=#176A68;fontSize=13;labelBackgroundColor=#F8F9F8;" edge="1" parent="1" source="43" target="54">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="78" value="1 : 0..2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;strokeColor=#176A68;strokeWidth=2;startArrow=ERone;startFill=0;endArrow=ERmany;endFill=0;exitX=1;exitY=0.8;exitDx=0;exitDy=0;entryX=0;entryY=0.15;entryDx=0;entryDy=0;fontColor=#176A68;fontSize=13;labelBackgroundColor=#F8F9F8;" edge="1" parent="1" source="43" target="64">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1440" y="655"/>
+              <mxPoint x="1440" y="810"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="79" value="1 : 52" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;strokeColor=#176A68;strokeWidth=2;startArrow=ERone;startFill=0;endArrow=ERmany;endFill=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;fontColor=#176A68;fontSize=13;labelBackgroundColor=#F8F9F8;" edge="1" parent="1" source="30" target="64">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="720" y="1190"/>
+              <mxPoint x="1650" y="1190"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="80" value="Пустые места не хранятся. История остаётся после выхода игрока из-за стола." style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=16;fontColor=#63747A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="75" y="1145" width="790" height="42"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="02 Индексы и ограничения" id="02 Индексы и ограничения">
+    <mxGraphModel dx="1900" dy="1230" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1900" pageHeight="1220" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="2" value="" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F8F9F8;strokeColor=none;fontFamily=Arial;fontSize=15;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="0" y="0" width="1900" height="1220"/>
+        </mxCell>
+        <mxCell id="3" value="Индексы и ограничения" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=34;fontColor=#26343A;fontStyle=1;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="75" y="35" width="1600" height="56"/>
+        </mxCell>
+        <mxCell id="4" value="Физические решения, которые поддерживают экраны и правила из ТЗ" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=18;fontColor=#63747A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="75" y="96" width="1650" height="36"/>
+        </mxCell>
+        <mxCell id="5" value="" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#C9D8D6;fontFamily=Arial;fontSize=15;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="75" y="170" width="830" height="780"/>
+        </mxCell>
+        <mxCell id="6" value="Индексы" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#176A68;strokeColor=#176A68;fontFamily=Arial;fontSize=22;fontColor=#FFFFFF;fontStyle=1;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="75" y="170" width="830" height="58"/>
+        </mxCell>
+        <mxCell id="7" value="ux_app_user_username_lower" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=17;fontColor=#176A68;fontStyle=1;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="102" y="247" width="770" height="28"/>
+        </mxCell>
+        <mxCell id="8" value="Уникальный lower(username): регистрация и вход" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=15;fontColor=#63747A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="102" y="275" width="770" height="26"/>
+        </mxCell>
+        <mxCell id="9" value="ix_game_table_active" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=17;fontColor=#176A68;fontStyle=1;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="102" y="322" width="770" height="28"/>
+        </mxCell>
+        <mxCell id="10" value="Активные столы для лобби" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=15;fontColor=#63747A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="102" y="350" width="770" height="26"/>
+        </mxCell>
+        <mxCell id="11" value="uq_table_seat_user" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=17;fontColor=#176A68;fontStyle=1;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="102" y="397" width="770" height="28"/>
+        </mxCell>
+        <mxCell id="12" value="Один пользователь за одним столом" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=15;fontColor=#63747A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="102" y="425" width="770" height="26"/>
+        </mxCell>
+        <mxCell id="13" value="ux_poker_hand_active_table" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=17;fontColor=#176A68;fontStyle=1;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="102" y="472" width="770" height="28"/>
+        </mxCell>
+        <mxCell id="14" value="Не более одной активной раздачи на стол" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=15;fontColor=#63747A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="102" y="500" width="770" height="26"/>
+        </mxCell>
+        <mxCell id="15" value="ix_poker_hand_table_finished" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=17;fontColor=#176A68;fontStyle=1;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="102" y="547" width="770" height="28"/>
+        </mxCell>
+        <mxCell id="16" value="Завершённые раздачи стола" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=15;fontColor=#63747A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="102" y="575" width="770" height="26"/>
+        </mxCell>
+        <mxCell id="17" value="ix_hand_player_history" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=17;fontColor=#176A68;fontStyle=1;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="102" y="622" width="770" height="28"/>
+        </mxCell>
+        <mxCell id="18" value="История раздач пользователя" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=15;fontColor=#63747A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="102" y="650" width="770" height="26"/>
+        </mxCell>
+        <mxCell id="19" value="ix_hand_action_timeline" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=17;fontColor=#176A68;fontStyle=1;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="102" y="697" width="770" height="28"/>
+        </mxCell>
+        <mxCell id="20" value="Действия по порядку в раздаче" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=15;fontColor=#63747A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="102" y="725" width="770" height="26"/>
+        </mxCell>
+        <mxCell id="21" value="ux_hand_card_hole_slot" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=17;fontColor=#176A68;fontStyle=1;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="102" y="772" width="770" height="28"/>
+        </mxCell>
+        <mxCell id="22" value="Не более двух личных карт игрока" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=15;fontColor=#63747A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="102" y="800" width="770" height="26"/>
+        </mxCell>
+        <mxCell id="23" value="ux_hand_card_board_slot" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=17;fontColor=#176A68;fontStyle=1;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="102" y="847" width="770" height="28"/>
+        </mxCell>
+        <mxCell id="24" value="Не более пяти общих карт" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=15;fontColor=#63747A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="102" y="875" width="770" height="26"/>
+        </mxCell>
+        <mxCell id="25" value="" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#C9D8D6;fontFamily=Arial;fontSize=15;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="945" y="170" width="880" height="780"/>
+        </mxCell>
+        <mxCell id="26" value="CHECK, UNIQUE и внешние ключи" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#B65C72;strokeColor=#B65C72;fontFamily=Arial;fontSize=22;fontColor=#FFFFFF;fontStyle=1;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="945" y="170" width="880" height="58"/>
+        </mxCell>
+        <mxCell id="27" value="Места и фишки" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=18;fontColor=#B65C72;fontStyle=1;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="975" y="247" width="810" height="28"/>
+        </mxCell>
+        <mxCell id="28" value="seat_no 1..6; баланс, стек, банк, ставки и выплаты &gt;= 0." style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=16;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="975" y="275" width="810" height="52"/>
+        </mxCell>
+        <mxCell id="29" value="Стол" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=18;fontColor=#B65C72;fontStyle=1;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="975" y="338" width="810" height="28"/>
+        </mxCell>
+        <mxCell id="30" value="big_blind &gt; small_blind &gt; 0; buy_in &gt;= big_blind." style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=16;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="975" y="366" width="810" height="52"/>
+        </mxCell>
+        <mxCell id="31" value="Уникальность" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=18;fontColor=#B65C72;fontStyle=1;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="975" y="429" width="810" height="28"/>
+        </mxCell>
+        <mxCell id="32" value="Имя стола, карта в колоде, место участника в раздаче." style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=16;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="975" y="457" width="810" height="52"/>
+        </mxCell>
+        <mxCell id="33" value="Карты" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=18;fontColor=#B65C72;fontStyle=1;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="975" y="520" width="810" height="28"/>
+        </mxCell>
+        <mxCell id="34" value="Код ранга и масти; карта либо в колоде, либо на поле, либо у игрока." style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=16;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="975" y="548" width="810" height="52"/>
+        </mxCell>
+        <mxCell id="35" value="Действия" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=18;fontColor=#B65C72;fontStyle=1;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="975" y="611" width="810" height="28"/>
+        </mxCell>
+        <mxCell id="36" value="FOLD/CHECK имеют amount = 0; остальные действия имеют amount &gt; 0." style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=16;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="975" y="639" width="810" height="52"/>
+        </mxCell>
+        <mxCell id="37" value="Связи" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=18;fontColor=#B65C72;fontStyle=1;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="975" y="702" width="810" height="28"/>
+        </mxCell>
+        <mxCell id="38" value="Действие и личная карта ссылаются на участника той же раздачи." style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=16;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="975" y="730" width="810" height="52"/>
+        </mxCell>
+        <mxCell id="39" value="Финал" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=18;fontColor=#B65C72;fontStyle=1;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="975" y="793" width="810" height="28"/>
+        </mxCell>
+        <mxCell id="40" value="phase = FINISHED тогда и только тогда, когда finished_at заполнено." style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=16;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="975" y="821" width="810" height="52"/>
+        </mxCell>
+        <mxCell id="41" value="" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#E3F3EF;strokeColor=none;fontFamily=Arial;fontSize=15;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="75" y="985" width="1750" height="175"/>
+        </mxCell>
+        <mxCell id="42" value="Правила, которые проверяет сервис в транзакции" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=21;fontColor=#176A68;fontStyle=1;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="105" y="1008" width="1660" height="35"/>
+        </mxCell>
+        <mxCell id="43" value="Вход списывает buy_in с баланса и создаёт место. Ход проверяет очередь, таймер и доступный стек.
+Сервис создаёт 52 карты без повторов, распределяет банк (включая ничью и all-in) и сохраняет историю.
+Выход возвращает остаток стека; пополнение до 1000 возможно только при балансе меньше 200 и один раз в день." style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=17;fontColor=#26343A;fontStyle=0;align=left;verticalAlign=middle;spacing=10;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="105" y="1055" width="1660" height="85"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
